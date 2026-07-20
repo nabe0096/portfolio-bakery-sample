@@ -1,0 +1,6 @@
+.DS_Store
+.netlify/
+node_modules/
+
+# 社内用メモ（公開しない）
+【社長へ】必要な写真リスト.txt

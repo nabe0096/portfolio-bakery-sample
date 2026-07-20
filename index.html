@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>パン屋 ヒネモス｜まちのパン屋の、一日時刻表</title>
+<meta name="description" content="宮崎県都城市のちいさなパン屋「ヒネモス」。朝6時半から窯に火を入れ、一日じゅう焼きたてをお届けします。焼き上がり時刻表と季節のパンをご覧ください。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ローディング幕 -->
+<div class="curtain" id="curtain" aria-hidden="true">
+  <p class="curtain__text">本日も、窯に火が入りました。</p>
+</div>
+
+<!-- ヘッダー -->
+<header class="header" id="header">
+  <a href="#top" class="header__logo">
+    <span class="header__logo-mark">◍</span>
+    <span class="header__logo-text">パン屋 ヒネモス</span>
+  </a>
+  <div class="header__status" id="shop-status">
+    <span class="header__status-dot"></span>
+    <span class="header__status-text">確認中…</span>
+  </div>
+  <nav class="nav" id="nav">
+    <ul class="nav__list">
+      <li><a href="#news"><em>01</em>ニュース</a></li>
+      <li><a href="#timetable"><em>02</em>時刻表</a></li>
+      <li><a href="#shun"><em>03</em>旬のパン</a></li>
+      <li><a href="#zukan"><em>04</em>図鑑</a></li>
+      <li><a href="#about"><em>05</em>店のこと</a></li>
+      <li><a href="#instagram"><em>06</em>窯場から</a></li>
+      <li><a href="#info"><em>07</em>ご案内</a></li>
+    </ul>
+    <a href="tel:0000000000" class="nav__tel">
+      <span class="nav__tel-label">取り置きのお電話</span>
+      <span class="nav__tel-number">000-000-0000</span>
+    </a>
+  </nav>
+  <button class="header__burger" id="burger" aria-label="メニューを開く" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- ヒーロー -->
+  <section class="hero">
+    <figure class="photo hero__bg" data-photo="窯から出したばかりのパン・お店の外観など（横長で大きめの写真、hero.jpg / hero-2.jpg / hero-3.jpg の3枚）">
+      <img src="images/hero.jpg" class="is-active" alt="窯から出したばかりのパン">
+      <img src="images/hero-2.jpg" alt="パン屋ヒネモスの風景">
+      <img src="images/hero-3.jpg" alt="パン屋ヒネモスの風景">
+    </figure>
+    <div class="hero__shade" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <p class="hero__eyebrow">BAKERY HINEMOSU ─ MIYAKONOJO</p>
+      <h1 class="hero__title">
+        <span class="hero__title-row">朝<em>6:30</em>、</span>
+        <span class="hero__title-row">窯に火が入る。</span>
+      </h1>
+      <p class="hero__lead">
+        パン屋ヒネモスの一日は、まちのだれよりも早く始まります。<br>
+        「ひねもす」は、朝から晩まで一日じゅう、という意味の古いことば。<br>
+        その名のとおり、閉店まで何度も何度も、焼きたてが並びます。
+      </p>
+      <p class="hero__date-line">
+        <span id="hero-date">――</span>
+        <span class="hero__date-sep">／</span>
+        <span id="hero-greeting">きょうも焼いています</span>
+      </p>
+    </div>
+    <a href="#news" class="hero__scroll" aria-label="下へスクロール">
+      <span>SCROLL</span>
+      <i></i>
+    </a>
+    <p class="hero__vertical">まちのパン屋の、一日時刻表。</p>
+  </section>
+
+  <!-- 帯（マーキー） -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marquee-track">
+      <span class="marquee__item"><span class="marquee__word">国産小麦</span><span class="marquee__sep">◍</span><span class="marquee__word">自家製酵母</span><span class="marquee__sep">◍</span><span class="marquee__word">薪の窯</span><span class="marquee__sep">◍</span><span class="marquee__word">焼きたては一日七回</span><span class="marquee__sep">◍</span><span class="marquee__word">売り切れごめん</span><span class="marquee__sep">◍</span></span>
+    </div>
+  </div>
+
+  <!-- 01 新着ニュース -->
+  <section class="news section" id="news">
+    <div class="section__head">
+      <span class="section__num">01</span>
+      <h2 class="section__title">新着ニュース</h2>
+      <p class="section__sub">News</p>
+    </div>
+    <ul class="news__list">
+      <li class="news__item">
+        <time class="news__date" datetime="2026-07-18">2026.07.18</time>
+        <span class="news__tag news__tag--menu">新メニュー</span>
+        <p class="news__text">「焼きとうもろこしのフォカッチャ」今年も始まりました。10:00の窯から毎日焼きます。</p>
+      </li>
+      <li class="news__item">
+        <time class="news__date" datetime="2026-07-10">2026.07.10</time>
+        <span class="news__tag news__tag--event">イベント</span>
+        <p class="news__text">7/26（日）「都城 朝市マルシェ」に出店します。バゲットと塩パンを窯出しのまま持っていきます。</p>
+      </li>
+      <li class="news__item">
+        <time class="news__date" datetime="2026-07-02">2026.07.02</time>
+        <span class="news__tag">お知らせ</span>
+        <p class="news__text">夏季休業のお知らせ：8/11（火）〜8/14（金）はお休みをいただきます。</p>
+      </li>
+      <li class="news__item">
+        <time class="news__date" datetime="2026-06-24">2026.06.24</time>
+        <span class="news__tag news__tag--media">メディア</span>
+        <p class="news__text">情報誌『みやざき食べある記』夏号に、牛すじカレーパンを掲載していただきました。</p>
+      </li>
+      <li class="news__item">
+        <time class="news__date" datetime="2026-06-15">2026.06.15</time>
+        <span class="news__tag news__tag--menu">新メニュー</span>
+        <p class="news__text">「桃のデニッシュ」14:30の窯で一日12個だけ。売り切れごめんです。</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 02 焼き上がり時刻表 -->
+  <section class="timetable section" id="timetable">
+    <div class="section__head">
+      <span class="section__num">02</span>
+      <h2 class="section__title">焼き上がり時刻表</h2>
+      <p class="section__sub">Baking Timetable</p>
+    </div>
+    <p class="timetable__note">
+      ヒネモスのパンは、一度に全部は並びません。<br>
+      窯はひとつ。だから一日じゅう、順番に焼き上がります。<br>
+      お目当てのパンは、この時刻の少しあとが食べごろです。
+    </p>
+    <div class="timetable__now" id="timetable-now">
+      <span class="timetable__now-label">いまの時刻</span>
+      <span class="timetable__now-time" id="now-clock">--:--</span>
+      <span class="timetable__now-msg" id="now-message"></span>
+    </div>
+    <ol class="timetable__list" id="timetable-list">
+      <li class="timetable__item" data-time="7:00">
+        <span class="timetable__time">7:00</span>
+        <div class="timetable__body">
+          <h3>クロワッサン・塩パン</h3>
+          <p>開店と同時に、バターの香りでお出迎え。朝いちばんの人気者です。</p>
+        </div>
+      </li>
+      <li class="timetable__item" data-time="8:30">
+        <span class="timetable__time">8:30</span>
+        <div class="timetable__body">
+          <h3>食パン（角・山）</h3>
+          <p>湯種でもっちり。予約取り置きがいちばん多いパンです。</p>
+        </div>
+      </li>
+      <li class="timetable__item" data-time="10:00">
+        <span class="timetable__time">10:00</span>
+        <div class="timetable__body">
+          <h3>バゲット・カンパーニュ</h3>
+          <p>自家製酵母のハード系。お昼の食卓に間に合う時間に。</p>
+        </div>
+      </li>
+      <li class="timetable__item" data-time="11:30">
+        <span class="timetable__time">11:30</span>
+        <div class="timetable__body">
+          <h3>惣菜パン・カレーパン</h3>
+          <p>揚げたて・焼きたてをお昼ごはんにどうぞ。</p>
+        </div>
+      </li>
+      <li class="timetable__item" data-time="13:00">
+        <span class="timetable__time">13:00</span>
+        <div class="timetable__body">
+          <h3>あんぱん・クリームパン</h3>
+          <p>おやつの時間にあわせて。あんこは毎朝炊いています。</p>
+        </div>
+      </li>
+      <li class="timetable__item" data-time="14:30">
+        <span class="timetable__time">14:30</span>
+        <div class="timetable__body">
+          <h3>季節のデニッシュ</h3>
+          <p>その日の果物で。数がいちばん少ない、まぼろしの窯です。</p>
+        </div>
+      </li>
+      <li class="timetable__item" data-time="16:00">
+        <span class="timetable__time">16:00</span>
+        <div class="timetable__body">
+          <h3>あしたの仕込みと、見切りの窯</h3>
+          <p>残りものに福あり。夕方だけの小さなお楽しみも焼きます。</p>
+        </div>
+      </li>
+    </ol>
+    <p class="timetable__caption">※ 時刻は目安です。天気と生地の機嫌で、前後することがあります。</p>
+  </section>
+
+  <!-- 03 旬のパン -->
+  <section class="shun section" id="shun">
+    <div class="section__head section__head--light">
+      <span class="section__num">03</span>
+      <h2 class="section__title">旬のパン</h2>
+      <p class="section__sub">Seasonal Bread</p>
+    </div>
+    <p class="shun__lead">
+      パンにも旬があります。果物がいちばんおいしい季節に、いちばんおいしいパンを。<br>
+      いまの季節のパンには <span class="shun__badge-sample">いまが旬</span> の印がついています。
+    </p>
+    <div class="shun__grid" id="shun-grid">
+      <article class="shun__card" data-season="spring">
+        <span class="shun__season">春<em>3–5月</em></span>
+        <figure class="photo photo--card" data-photo="いちごのデニッシュなど春らしいパンの写真">
+          <img src="images/shun-spring.jpg" alt="いちごとルバーブのデニッシュ">
+        </figure>
+        <h3>いちごとルバーブのデニッシュ</h3>
+        <p>地元の朝摘みいちごを、カスタードと一緒に。</p>
+      </article>
+      <article class="shun__card" data-season="summer">
+        <span class="shun__season">夏<em>6–8月</em></span>
+        <figure class="photo photo--card" data-photo="とうもろこしのパン・夏野菜のパンの写真">
+          <img src="images/shun-summer.jpg" alt="焼きとうもろこしのフォカッチャ">
+        </figure>
+        <h3>焼きとうもろこしのフォカッチャ</h3>
+        <p>茹でずに焼いて甘みを閉じこめた、夏だけの看板。</p>
+      </article>
+      <article class="shun__card" data-season="autumn">
+        <span class="shun__season">秋<em>9–11月</em></span>
+        <figure class="photo photo--card" data-photo="いちじくやくるみのハード系パンの写真">
+          <img src="images/shun-autumn.jpg" alt="いちじくとくるみのカンパーニュ">
+        </figure>
+        <h3>いちじくとくるみのカンパーニュ</h3>
+        <p>赤ワインに漬けたいちじくがごろごろ。</p>
+      </article>
+      <article class="shun__card" data-season="winter">
+        <span class="shun__season">冬<em>12–2月</em></span>
+        <figure class="photo photo--card" data-photo="シュトレンなど冬の焼き菓子系パンの写真">
+          <img src="images/shun-winter.jpg" alt="ヒネモスのシュトレン">
+        </figure>
+        <h3>ヒネモスのシュトレン</h3>
+        <p>一か月かけて熟成。毎年11月に予約が始まります。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 04 パンの図鑑 -->
+  <section class="zukan section" id="zukan">
+    <div class="section__head">
+      <span class="section__num">04</span>
+      <h2 class="section__title">パンの図鑑</h2>
+      <p class="section__sub">Bread Encyclopedia</p>
+    </div>
+    <p class="zukan__lead">いつも棚に並ぶ、定番たち。自動でゆっくり流れます。矢印ボタンでも動かせます。</p>
+    <div class="zukan__stage">
+      <div class="zukan__scroller" id="zukan-scroller">
+      <article class="zukan__card">
+        <span class="zukan__no">No.01</span>
+        <figure class="photo photo--square" data-photo="クロワッサンの写真">
+          <img src="images/zukan-01.jpg" alt="クロワッサン">
+        </figure>
+        <h3>クロワッサン</h3>
+        <p class="zukan__desc">27層。かじると机が粉だらけになる、正しいやつ。</p>
+        <span class="zukan__price">¥280</span>
+      </article>
+      <article class="zukan__card">
+        <span class="zukan__no">No.02</span>
+        <figure class="photo photo--square" data-photo="塩パンの写真">
+          <img src="images/zukan-02.jpg" alt="塩パン">
+        </figure>
+        <h3>塩パン</h3>
+        <p class="zukan__desc">底にたまったバターまでが本体です。</p>
+        <span class="zukan__price">¥180</span>
+      </article>
+      <article class="zukan__card">
+        <span class="zukan__no">No.03</span>
+        <figure class="photo photo--square" data-photo="食パンの写真">
+          <img src="images/zukan-03.jpg" alt="湯種食パン">
+        </figure>
+        <h3>湯種食パン</h3>
+        <p class="zukan__desc">一日目はそのまま、二日目はトーストで。</p>
+        <span class="zukan__price">¥480<small>／1斤</small></span>
+      </article>
+      <article class="zukan__card">
+        <span class="zukan__no">No.04</span>
+        <figure class="photo photo--square" data-photo="バゲットの写真">
+          <img src="images/zukan-04.jpg" alt="バゲット">
+        </figure>
+        <h3>バゲット</h3>
+        <p class="zukan__desc">気泡ぼこぼこ。皮の香ばしさで勝負します。</p>
+        <span class="zukan__price">¥380</span>
+      </article>
+      <article class="zukan__card">
+        <span class="zukan__no">No.05</span>
+        <figure class="photo photo--square" data-photo="カンパーニュの写真">
+          <img src="images/zukan-05.jpg" alt="カンパーニュ">
+        </figure>
+        <h3>カンパーニュ</h3>
+        <p class="zukan__desc">自家製酵母でゆっくり発酵。翌日が食べごろ。</p>
+        <span class="zukan__price">¥650<small>／ホール</small></span>
+      </article>
+      <article class="zukan__card">
+        <span class="zukan__no">No.06</span>
+        <figure class="photo photo--square" data-photo="カレーパンの写真">
+          <img src="images/zukan-06.jpg" alt="カレーパン">
+        </figure>
+        <h3>牛すじカレーパン</h3>
+        <p class="zukan__desc">中身は前日から煮込む牛すじカレー。11:30揚げたて。</p>
+        <span class="zukan__price">¥320</span>
+      </article>
+      <article class="zukan__card">
+        <span class="zukan__no">No.07</span>
+        <figure class="photo photo--square" data-photo="あんぱんの写真">
+          <img src="images/zukan-07.jpg" alt="あんぱん">
+        </figure>
+        <h3>毎朝炊きあんぱん</h3>
+        <p class="zukan__desc">あんこは毎朝、店の奥で炊いています。塩ひとつまみ。</p>
+        <span class="zukan__price">¥240</span>
+      </article>
+      <article class="zukan__card">
+        <span class="zukan__no">No.08</span>
+        <figure class="photo photo--square" data-photo="クリームパンの写真">
+          <img src="images/zukan-08.jpg" alt="クリームパン">
+        </figure>
+        <h3>ぷくぷくクリームパン</h3>
+        <p class="zukan__desc">バニラビーンズ入りカスタード。子どもの定番。</p>
+        <span class="zukan__price">¥260</span>
+      </article>
+      </div>
+      <button class="zukan__btn zukan__btn--prev" id="zukan-prev" type="button" aria-label="前のパンへ">←</button>
+      <button class="zukan__btn zukan__btn--next" id="zukan-next" type="button" aria-label="次のパンへ">→</button>
+    </div>
+  </section>
+
+  <!-- 05 店のこと -->
+  <section class="about section" id="about">
+    <div class="section__head">
+      <span class="section__num">05</span>
+      <h2 class="section__title">店のこと</h2>
+      <p class="section__sub">About Us</p>
+    </div>
+    <div class="about__grid">
+      <figure class="photo photo--tall" data-photo="店主がパンを作っている作業風景の写真（縦長）">
+        <img src="images/about-01.jpg" alt="生地を仕込む店主">
+        <figcaption>朝4時、仕込みの時間。</figcaption>
+      </figure>
+      <div class="about__text">
+        <h3 class="about__catch">派手なパンは、<br>焼けません。</h3>
+        <p>
+          ヒネモスの棚には、めずらしいパンはあまり並びません。クロワッサン、食パン、あんぱん。どこにでもあるパンを、どこよりもまじめに焼く。それだけを、開店からずっと続けています。
+        </p>
+        <p>
+          小麦は九州産。酵母は店の奥で育てている自家製。窯の火加減は、その日の天気と相談しながら。近道はぜんぶ試して、ぜんぶやめました。遠回りのほうが、おいしかったからです。
+        </p>
+        <p>
+          夕方、棚が空っぽになった店で「また明日」と言ってもらえる。それがこの仕事のいちばんの報酬です。
+        </p>
+        <p class="about__sign">パン屋ヒネモス 店主</p>
+      </div>
+      <figure class="photo photo--wide" data-photo="棚にパンが並んでいる店内の写真（横長）">
+        <img src="images/about-02.jpg" alt="パンが並ぶ店内の棚">
+        <figcaption>10時すぎ、棚がいちばん賑やかな時間。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 06 きょうの窯場から（Instagram） -->
+  <section class="insta section" id="instagram">
+    <div class="section__head">
+      <span class="section__num">06</span>
+      <h2 class="section__title">きょうの窯場から</h2>
+      <p class="section__sub">Instagram</p>
+    </div>
+    <p class="insta__lead">
+      その日の焼き上がりと売り切れ情報は、毎朝Instagramでお知らせしています。<br>
+      写真をタップすると、投稿が開きます。
+    </p>
+    <div class="insta__grid">
+      <a class="insta__item" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagramの投稿を見る">
+        <figure class="photo photo--square" data-photo="Instagram投稿①（焼きたてパンの写真）">
+          <img src="images/insta-01.jpg" alt="今朝のクロワッサン、焼き上がりました">
+        </figure>
+        <span class="insta__overlay">投稿を見る ↗</span>
+      </a>
+      <a class="insta__item" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagramの投稿を見る">
+        <figure class="photo photo--square" data-photo="Instagram投稿②（窯や仕込みの様子）">
+          <img src="images/insta-02.jpg" alt="今日の窯の火入れの様子">
+        </figure>
+        <span class="insta__overlay">投稿を見る ↗</span>
+      </a>
+      <a class="insta__item" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagramの投稿を見る">
+        <figure class="photo photo--square" data-photo="Instagram投稿③（季節のパン）">
+          <img src="images/insta-03.jpg" alt="季節のデニッシュ、本日14:30から">
+        </figure>
+        <span class="insta__overlay">投稿を見る ↗</span>
+      </a>
+      <a class="insta__item" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagramの投稿を見る">
+        <figure class="photo photo--square" data-photo="Instagram投稿④（棚に並ぶパン）">
+          <img src="images/insta-04.jpg" alt="本日の棚、出揃いました">
+        </figure>
+        <span class="insta__overlay">投稿を見る ↗</span>
+      </a>
+      <a class="insta__item" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagramの投稿を見る">
+        <figure class="photo photo--square" data-photo="Instagram投稿⑤（サンドイッチや惣菜パン）">
+          <img src="images/insta-05.jpg" alt="お昼の惣菜パン、揚げたてです">
+        </figure>
+        <span class="insta__overlay">投稿を見る ↗</span>
+      </a>
+      <a class="insta__item" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagramの投稿を見る">
+        <figure class="photo photo--square" data-photo="Instagram投稿⑥（お客さんへのお知らせ的な1枚）">
+          <img src="images/insta-06.jpg" alt="本日は売り切れのため閉店しました">
+        </figure>
+        <span class="insta__overlay">投稿を見る ↗</span>
+      </a>
+    </div>
+    <div class="insta__foot">
+      <a class="insta__btn" href="https://www.instagram.com/" target="_blank" rel="noopener">
+        <span class="insta__btn-icon">◍</span>
+        <span>@bakery_hinemosu をフォローする</span>
+      </a>
+      <p class="insta__note">※ サンプルのため、リンク先はInstagramのトップページです。</p>
+    </div>
+  </section>
+
+  <!-- 07 取り置き・ご案内 -->
+  <section class="info section" id="info">
+    <div class="section__head section__head--light">
+      <span class="section__num">07</span>
+      <h2 class="section__title">取り置き・ご案内</h2>
+      <p class="section__sub">Information</p>
+    </div>
+    <div class="info__grid">
+      <div class="info__reserve">
+        <h3>売り切れごめん、の前に。</h3>
+        <p>
+          食パン・シュトレン・ホールのカンパーニュは、お電話で取り置きができます。<br>
+          「時刻表を見て◯時に取りに行きます」と言っていただければ、焼きたてをお包みして待っています。
+        </p>
+        <a href="tel:0000000000" class="info__tel">
+          <span class="info__tel-label">TEL（9:00–16:00）</span>
+          <span class="info__tel-number">000-000-0000</span>
+        </a>
+        <p class="info__reserve-note">※ フォームやアプリはありません。声でやりとりするのが、うちのやり方です。</p>
+      </div>
+      <dl class="info__table">
+        <div><dt>店名</dt><dd>パン屋 ヒネモス</dd></div>
+        <div><dt>住所</dt><dd>〒885-0000 宮崎県都城市◯◯町1-2-3</dd></div>
+        <div><dt>営業時間</dt><dd>7:00 – 17:00（売り切れ次第閉店）</dd></div>
+        <div><dt>定休日</dt><dd>水曜・第2木曜</dd></div>
+        <div><dt>駐車場</dt><dd>店舗前に3台</dd></div>
+        <div><dt>支払い</dt><dd>現金・各種キャッシュレス対応</dd></div>
+      </dl>
+    </div>
+    <div class="info__map">
+      <iframe
+        src="https://www.google.com/maps?q=%E5%AE%AE%E5%B4%8E%E7%9C%8C%E9%83%BD%E5%9F%8E%E5%B8%82&output=embed"
+        loading="lazy" title="パン屋ヒネモスの地図" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="footer">
+  <p class="footer__logo">パン屋 ヒネモス</p>
+  <p class="footer__word">ひねもす ── 朝から晩まで、一日じゅう。</p>
+  <p class="footer__copy">&copy; 2026 Bakery Hinemosu. <span>このサイトはサンプルです。</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
